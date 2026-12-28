@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mohammad Malik</h1>
 
 <p align="center">
-  <b>Software Engineer II</b> · Backend & AI Consultant
+  <b>Senior AI Engineer</b> who's too into tech
 </p>
 
 <p align="center">
